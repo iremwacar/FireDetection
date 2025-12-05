@@ -28,8 +28,15 @@ class FireDetector:
             class_name = self.model.names[cls_id]
 
             # Çizim renklerini belirle (Yangın kırmızı, diğerleri sarı)
-            color = (0, 0, 255) if class_name == 'Fire' else (0, 255, 255)
-            
+            # Renk Ayarları (BGR formatında: Blue, Green, Red)
+            if class_name == 'Fire':
+                color = (0, 0, 255)      # Kırmızı (Ateş)
+            elif class_name == 'Smoke':
+                color = (200, 200, 200)  # Gri/Beyazımsı (Duman)
+            else:
+                color = (0, 255, 255)    # Sarı (Bilinmeyen)
+            # -------------------------
+
             # Kutu koordinatları
             x1, y1, x2, y2 = map(int, box.xyxy[0])
             

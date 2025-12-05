@@ -10,4 +10,4 @@ ALERT_COOLDOWN = 15        # İki alarm arası bekleme süresi (saniye)
 
 # Hangi sınıflar için alarm çalınsın?
 # Modelindeki sınıf isimleriyle birebir aynı olmalı (örn: 'Fire', 'Smoke')
-ALARM_CLASSES = ['Fire']
+ALARM_CLASSES = ['Fire', 'Smoke']
